@@ -5,3 +5,4 @@
 - World View reads public USGS and NASA feeds directly, caches only public event data, and uses Leaflet with attributed OpenStreetMap tiles; external weather stays in the provider's embed — keeps provenance visible without inventing observations.
 - Official brand colors and gradients are semantic CSS tokens shared by navigation and buttons — keeps the uploaded logo's identity consistent across themes.
 - The app is offline-first: data and media save on the device (`src/lib/offline/`), online storage is opt-in and every online failure falls back to local — the owner runs it non-profit and must never be blocked by paid service limits.
+- Desktop app: `electron/main.cjs` serves `dist` over 127.0.0.1 and is packaged with `@electron/packager` via `npm run desktop:win|mac|linux` (not electron-builder, not loadFile); keep Vite `base` at `/` — relative base breaks nested routes and loadFile breaks routing.

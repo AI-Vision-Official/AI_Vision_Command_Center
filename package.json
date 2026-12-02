@@ -8,7 +8,11 @@
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "desktop": "vite build && npx -y electron electron/main.cjs",
+    "desktop:win": "vite build && node electron/pack.cjs win32 x64",
+    "desktop:mac": "vite build && node electron/pack.cjs darwin arm64",
+    "desktop:linux": "vite build && node electron/pack.cjs linux x64"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",
