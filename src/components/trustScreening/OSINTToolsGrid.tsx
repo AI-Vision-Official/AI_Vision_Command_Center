@@ -46,6 +46,16 @@ const osintTools: OSINTTool[] = [
     instructions: 'Enter username to check availability across platforms'
   },
   {
+    id: 'usersearch',
+    name: 'UserSearch',
+    description: 'Research usernames, email addresses and phone numbers across public sources and integrated premium data. Full access requires an account; premium data is paid.',
+    category: 'identity',
+    url: 'https://usersearch.com/',
+    icon: User,
+    type: 'external',
+    instructions: 'Open the homepage and choose a search type. Some username searches need no account; full access requires an account and premium data is paid.'
+  },
+  {
     id: 'sherlock',
     name: 'Sherlock',
     description: 'Find social media accounts by username',
